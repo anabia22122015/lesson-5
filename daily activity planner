@@ -1,0 +1,27 @@
+# ================================
+# DAILY ACTIVITY PLANNER
+# ================================
+
+# ---------- PART 1: homework time ----------
+homework_time=float(input("enter your homework time in minutes:")) 
+homework_time=round(homework_time)
+
+
+# ---------- PART 2: choose a plan ----------
+if homework_time > 60 :
+    print("start homework now!")
+    print("tht is a long homework session")
+else:
+    print("finish homework quickly")
+    print("that is a long homework session")
+
+# ---------- PART 3: free time ----------
+# YOUR CODE HERE
+# Ask: Is there free time after homework? (yes/no)
+# If the answer is "yes", print a reminder to pick a hobby.
+# If the answer is anything else, print nothing.
+
+# ---------- PART 4: summary ----------
+print("===== DAILY PLAN =====")
+# YOUR CODE HERE
+# Print the homework minutes, the plan and the free time answer.
